@@ -1,0 +1,32 @@
+timestamp,state,reason
+2026-06-13 18:23:53,DROWSY,Yawn detected 1.58s
+2026-06-13 18:24:33,DROWSY,Long eye closure 1.09s
+2026-06-13 18:24:34,MICROSLEEP,Eye closed 2.04s
+2026-06-13 18:24:37,DROWSY,Long eye closure 1.09s
+2026-06-13 18:24:38,MICROSLEEP,Eye closed 2.05s
+2026-06-13 18:24:43,DROWSY,Yawn detected 1.59s
+2026-06-13 18:24:45,MICROSLEEP,Eye closed 2.12s
+2026-06-13 18:24:50,DROWSY,Yawn detected 1.54s
+2026-06-13 18:24:51,MICROSLEEP,Eye closed 2.14s
+2026-06-13 18:24:52,DROWSY,Frequent yawns: 2
+2026-06-13 18:25:04,DROWSY,Yawn detected 1.57s
+2026-06-13 18:25:05,MICROSLEEP,Eye closed 2.10s
+2026-06-13 18:25:14,DROWSY,Long eye closure 1.07s
+2026-06-13 18:25:15,MICROSLEEP,Eye closed 2.00s
+2026-06-13 18:25:20,DROWSY,Long eye closure 1.05s
+2026-06-13 18:25:36,DROWSY,Frequent blinks: 3
+2026-06-13 18:25:37,DROWSY,Frequent blinks: 3
+2026-06-13 18:25:41,DROWSY,Frequent blinks: 3
+2026-06-13 18:25:48,DROWSY,Long eye closure 1.01s
+2026-06-13 18:25:55,DROWSY,Long eye closure 1.11s
+2026-06-13 22:39:49,DROWSY,Long eye closure 1.19s
+2026-06-13 22:39:55,DROWSY,Long eye closure 1.03s
+2026-06-13 22:39:56,MICROSLEEP,Eye closed 2.31s
+2026-06-13 22:40:03,DROWSY,Yawn detected 1.62s
+2026-06-13 22:40:13,DROWSY,Yawn detected 1.57s
+2026-06-13 22:40:21,DROWSY,Yawn detected 1.69s
+2026-06-13 22:40:35,DROWSY,Frequent blinks: 3
+2026-06-13 22:50:12,DROWSY,Yawn detected 1.61s
+2026-06-16 17:17:49,DROWSY,Yawn detected 1.73s
+2026-06-16 17:17:59,DROWSY,Long eye closure 1.07s
+2026-06-16 17:18:00,MICROSLEEP,Eye closed 2.05s
