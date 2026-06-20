@@ -202,6 +202,10 @@ Only event rows are stored. The system does not store or upload video footage.
 - https://universe.roboflow.com/class-wz5a4/kun_amn/browse?queryText=&pageSize=50&startingIndex=0&browseQuery=true
 
 # Team
+# Youtube Link
+
+https://youtu.be/A3KIKp8_GpI
+
 
 Team D
 
@@ -209,6 +213,8 @@ Team D
 - 박종민
 - Dan Nguyen
 - Hussam Al Khayal
+
+- 
 
 ## Disclaimer
 
